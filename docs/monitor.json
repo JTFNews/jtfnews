@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-29T23:26:23.917671+00:00",
+  "timestamp": "2026-11-29T23:41:34.923257+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3215837,
+  "uptime_seconds": 3216748,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1787,
+    "number": 1788,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -14,31 +14,31 @@
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 15,
-        "cost_usd": 0.041190000000000004,
+        "calls": 17,
+        "cost_usd": 0.052050000000000006,
         "details": {
-          "characters": 1373
+          "characters": 1735
         }
       },
       "claude": {
-        "calls": 539,
-        "cost_usd": 0.21175724999999979,
+        "calls": 551,
+        "cost_usd": 0.21575499999999975,
         "details": {
-          "input_tokens": 510839,
-          "output_tokens": 67238
+          "input_tokens": 520140,
+          "output_tokens": 68576
         }
       }
     },
-    "total_usd": 0.2529,
+    "total_usd": 0.2678,
     "month_estimate_usd": 5.76,
     "daily_budget": 1.67,
-    "budget_pct": 15.2
+    "budget_pct": 16.1
   },
   "queue": {
-    "size": 41,
-    "oldest_item_age_hours": 23.9
+    "size": 40,
+    "oldest_item_age_hours": 24.2
   },
-  "stories_today": 10,
+  "stories_today": 11,
   "sources": {
     "total": 21,
     "successful": 20,
@@ -48,20 +48,60 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-11-29T22:30:23.810138+00:00",
+      "timestamp": "2026-11-29T23:31:20.823339+00:00",
       "level": "WARNING",
-      "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
+      "message": "load_digest_video_ids_from_feed: 2026-11-28 has no <link>, skipping"
     },
     {
-      "timestamp": "2026-11-29T23:00:23.667224+00:00",
+      "timestamp": "2026-11-29T23:31:20.823548+00:00",
       "level": "WARNING",
-      "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
+      "message": "load_digest_video_ids_from_feed: 2026-11-27 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.823691+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-11-26 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.823829+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-11-25 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.824022+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-11-24 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.824195+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-11-23 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.824469+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-11-22 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:20.824964+00:00",
+      "level": "WARNING",
+      "message": "propagate_correction_to_youtube: no YouTube video for 2026-11-29, skipping"
+    },
+    {
+      "timestamp": "2026-11-29T23:31:32.185957+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-11-29T23:36:34.776662+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
     }
   ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 18,
     "degraded_services": []
   },
   "daily_digest": {
