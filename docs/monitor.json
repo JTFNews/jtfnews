@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-11-30T02:56:44.861704+00:00",
+  "timestamp": "2026-11-30T03:01:12.443104+00:00",
+  "web_refresh_at": "2026-11-30T03:01:12.443104+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3228457,
+  "uptime_seconds": 3228725,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1794,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 1795,
+    "duration_seconds": 63.7,
+    "headlines_scraped": 176,
+    "headlines_processed": 6,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
@@ -21,22 +22,22 @@
         }
       },
       "claude": {
-        "calls": 266,
-        "cost_usd": 0.10522875000000001,
+        "calls": 275,
+        "cost_usd": 0.10821825000000002,
         "details": {
-          "input_tokens": 254030,
-          "output_tokens": 33377
+          "input_tokens": 261258,
+          "output_tokens": 34323
         }
       }
     },
-    "total_usd": 0.1337,
+    "total_usd": 0.1367,
     "month_estimate_usd": 5.76,
     "daily_budget": 1.67,
-    "budget_pct": 8.0
+    "budget_pct": 8.2
   },
   "queue": {
-    "size": 38,
-    "oldest_item_age_hours": 23.4
+    "size": 40,
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 8,
   "sources": {
@@ -48,12 +49,12 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-11-30T02:00:23.901690+00:00",
+      "timestamp": "2026-11-30T02:30:23.571479+00:00",
       "level": "WARNING",
       "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
     },
     {
-      "timestamp": "2026-11-30T02:30:23.571479+00:00",
+      "timestamp": "2026-11-30T03:00:24.104017+00:00",
       "level": "WARNING",
       "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
     }
@@ -61,7 +62,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -80,5 +81,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
