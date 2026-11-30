@@ -1,67 +1,51 @@
 {
-  "timestamp": "2026-11-29T23:56:39.450526+00:00",
+  "timestamp": "2026-11-30T00:29:35.553845+00:00",
+  "web_refresh_at": "2026-11-30T00:29:35.553845+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3217652,
+  "uptime_seconds": 3219628,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1788,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 1789,
+    "duration_seconds": 503.8,
+    "headlines_scraped": 186,
+    "headlines_processed": 186,
+    "stories_published": 7,
+    "stories_queued": 26
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 17,
-        "cost_usd": 0.052050000000000006,
+        "calls": 9,
+        "cost_usd": 0.025830000000000002,
         "details": {
-          "characters": 1735
+          "characters": 861
         }
       },
       "claude": {
-        "calls": 551,
-        "cost_usd": 0.21575499999999975,
+        "calls": 235,
+        "cost_usd": 0.09191475000000002,
         "details": {
-          "input_tokens": 520140,
-          "output_tokens": 68576
+          "input_tokens": 222249,
+          "output_tokens": 29082
         }
       }
     },
-    "total_usd": 0.2678,
+    "total_usd": 0.1177,
     "month_estimate_usd": 5.76,
     "daily_budget": 1.67,
-    "budget_pct": 16.1
+    "budget_pct": 7.1
   },
   "queue": {
-    "size": 40,
-    "oldest_item_age_hours": 24.4
+    "size": 38,
+    "oldest_item_age_hours": 24.0
   },
-  "stories_today": 11,
+  "stories_today": 7,
   "sources": {
     "total": 21,
-    "successful": 20,
-    "failed": [
-      "Congress.gov"
-    ]
+    "successful": 21,
+    "failed": []
   },
   "recent_errors": [
-    {
-      "timestamp": "2026-11-29T23:31:20.823339+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-11-28 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-11-29T23:31:20.823548+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-11-27 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-11-29T23:31:20.823691+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-11-26 has no <link>, skipping"
-    },
     {
       "timestamp": "2026-11-29T23:31:20.823829+00:00",
       "level": "WARNING",
@@ -96,29 +80,51 @@
       "timestamp": "2026-11-29T23:36:34.776662+00:00",
       "level": "WARNING",
       "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-11-30T00:21:04.354819+00:00",
+      "level": "ERROR",
+      "message": "Podcast pipeline failed: Archive URL not reachable after 900s: https://archive.org/download/jtf-news-2026-11-29/2026-11-29-daily-digest.mp3"
+    },
+    {
+      "timestamp": "2026-11-30T00:21:10.228994+00:00",
+      "level": "ERROR",
+      "message": "Error deleting audio archive 2026-09-11: [Errno 13] Permission denied: '/Users/larryseyer/JTFNews/audio/archive/2026-09-11/f3559d7907bf.mp3'"
+    },
+    {
+      "timestamp": "2026-11-30T00:21:26.449978+00:00",
+      "level": "WARNING",
+      "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
     }
   ],
   "status": {
     "state": "running",
-    "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "stream_health": "offline",
+    "next_cycle_minutes": 0,
     "degraded_services": []
   },
   "daily_digest": {
-    "last_date": "2026-11-28",
-    "next_digest_at": "2026-11-30T00:00:00+00:00",
+    "last_date": "2026-11-29",
+    "next_digest_at": "2026-12-01T00:00:00+00:00",
     "status": "success",
     "upload_status": "success",
     "error_message": "",
-    "last_completed_at": "2026-11-29T00:04:18.386688+00:00",
-    "story_count": 9,
-    "duration_seconds": 94,
-    "video_path": "/Users/larryseyer/JTFNews/video/2026-11-28-daily-digest.mp4",
-    "youtube_id": "tD4y233GRho",
-    "youtube_url": "https://youtube.com/watch?v=tD4y233GRho",
+    "last_completed_at": "2026-11-30T00:04:20.927723+00:00",
+    "story_count": 11,
+    "duration_seconds": 98,
+    "video_path": "/Users/larryseyer/JTFNews/video/2026-11-29-daily-digest.mp4",
+    "youtube_id": "6TB9N3wLsZM",
+    "youtube_url": "https://youtube.com/watch?v=6TB9N3wLsZM",
     "archive_org_id": "jtf-news-2026-11-28",
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
