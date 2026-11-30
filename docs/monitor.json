@@ -1,44 +1,45 @@
 {
-  "timestamp": "2026-11-30T06:56:34.221588+00:00",
+  "timestamp": "2026-11-30T07:01:24.528217+00:00",
+  "web_refresh_at": "2026-11-30T07:01:24.528217+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3242847,
+  "uptime_seconds": 3243137,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1802,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 1803,
+    "duration_seconds": 76.0,
+    "headlines_scraped": 176,
+    "headlines_processed": 8,
+    "stories_published": 1,
+    "stories_queued": 1
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 12,
-        "cost_usd": 0.03504,
+        "calls": 13,
+        "cost_usd": 0.03855,
         "details": {
-          "characters": 1168
+          "characters": 1285
         }
       },
       "claude": {
-        "calls": 333,
-        "cost_usd": 0.131152,
+        "calls": 345,
+        "cost_usd": 0.13540875,
         "details": {
-          "input_tokens": 316163,
-          "output_tokens": 41689
+          "input_tokens": 326415,
+          "output_tokens": 43044
         }
       }
     },
-    "total_usd": 0.1662,
+    "total_usd": 0.174,
     "month_estimate_usd": 5.76,
     "daily_budget": 1.67,
-    "budget_pct": 10.0
+    "budget_pct": 10.4
   },
   "queue": {
-    "size": 42,
-    "oldest_item_age_hours": 24.4
+    "size": 41,
+    "oldest_item_age_hours": 21.5
   },
-  "stories_today": 9,
+  "stories_today": 10,
   "sources": {
     "total": 21,
     "successful": 20,
@@ -48,12 +49,12 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-11-30T06:00:22.761479+00:00",
+      "timestamp": "2026-11-30T06:30:22.809925+00:00",
       "level": "WARNING",
       "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
     },
     {
-      "timestamp": "2026-11-30T06:30:22.809925+00:00",
+      "timestamp": "2026-11-30T07:00:22.738479+00:00",
       "level": "WARNING",
       "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
     }
@@ -61,7 +62,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -80,5 +81,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
