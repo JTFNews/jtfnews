@@ -1,60 +1,55 @@
 {
-  "timestamp": "2026-11-30T21:56:40.250240+00:00",
+  "timestamp": "2026-11-30T22:01:35.604139+00:00",
+  "web_refresh_at": "2026-11-30T22:01:35.604139+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3296853,
+  "uptime_seconds": 3297148,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1832,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 1833,
+    "duration_seconds": 86.8,
+    "headlines_scraped": 177,
+    "headlines_processed": 12,
+    "stories_published": 1,
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 22,
-        "cost_usd": 0.06083999999999999,
+        "calls": 23,
+        "cost_usd": 0.06338999999999999,
         "details": {
-          "characters": 2028
+          "characters": 2113
         }
       },
       "claude": {
-        "calls": 747,
-        "cost_usd": 0.2845195000000001,
+        "calls": 765,
+        "cost_usd": 0.2908557500000001,
         "details": {
-          "input_tokens": 688268,
-          "output_tokens": 89962
+          "input_tokens": 703603,
+          "output_tokens": 91964
         }
       }
     },
-    "total_usd": 0.3454,
+    "total_usd": 0.3542,
     "month_estimate_usd": 5.76,
     "daily_budget": 1.67,
-    "budget_pct": 20.7
+    "budget_pct": 21.3
   },
   "queue": {
-    "size": 65,
-    "oldest_item_age_hours": 21.6
+    "size": 66,
+    "oldest_item_age_hours": 21.7
   },
-  "stories_today": 19,
+  "stories_today": 20,
   "sources": {
     "total": 21,
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [
-    {
-      "timestamp": "2026-11-30T21:00:14.204482+00:00",
-      "level": "WARNING",
-      "message": "robots.txt blocks: https://www.france24.com/en/"
-    }
-  ],
+  "recent_errors": [],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -73,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
