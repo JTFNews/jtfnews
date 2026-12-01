@@ -1,44 +1,45 @@
 {
-  "timestamp": "2026-11-30T23:56:26.461253+00:00",
+  "timestamp": "2026-12-01T00:19:19.962956+00:00",
+  "web_refresh_at": "2026-12-01T00:19:19.962956+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3304039,
-  "availability_pct": 100.0,
+  "uptime_seconds": 3305413,
+  "availability_pct": 0,
   "cycle": {
-    "number": 1836,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 1837,
+    "duration_seconds": 481.4,
+    "headlines_scraped": 187,
+    "headlines_processed": 187,
+    "stories_published": 4,
+    "stories_queued": 12
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 23,
-        "cost_usd": 0.06338999999999999,
+        "calls": 6,
+        "cost_usd": 0.01923,
         "details": {
-          "characters": 2113
+          "characters": 641
         }
       },
       "claude": {
-        "calls": 803,
-        "cost_usd": 0.3066002500000001,
+        "calls": 234,
+        "cost_usd": 0.09160974999999992,
         "details": {
-          "input_tokens": 740156,
-          "output_tokens": 97249
+          "input_tokens": 223049,
+          "output_tokens": 28678
         }
       }
     },
-    "total_usd": 0.37,
-    "month_estimate_usd": 5.76,
-    "daily_budget": 1.67,
-    "budget_pct": 22.2
+    "total_usd": 0.1108,
+    "month_estimate_usd": 5.95,
+    "daily_budget": 1.61,
+    "budget_pct": 6.9
   },
   "queue": {
-    "size": 68,
-    "oldest_item_age_hours": 23.6
+    "size": 76,
+    "oldest_item_age_hours": 24.0
   },
-  "stories_today": 20,
+  "stories_today": 4,
   "sources": {
     "total": 21,
     "successful": 21,
@@ -46,32 +47,39 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-11-30T23:01:10.945296+00:00",
-      "level": "WARNING",
-      "message": "Failed to fetch from CDC Newsroom: HTTPSConnectionPool(host='www.cdc.gov', port=443): Read timed out. (read timeout=15)"
+      "timestamp": "2026-12-01T00:11:16.812884+00:00",
+      "level": "ERROR",
+      "message": "Error deleting audio archive 2026-09-11: [Errno 13] Permission denied: '/Users/larryseyer/JTFNews/audio/archive/2026-09-11/f3559d7907bf.mp3'"
     }
   ],
   "status": {
     "state": "running",
-    "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "stream_health": "offline",
+    "next_cycle_minutes": 10,
     "degraded_services": []
   },
   "daily_digest": {
-    "last_date": "2026-11-29",
-    "next_digest_at": "2026-12-01T00:00:00+00:00",
+    "last_date": "2026-11-30",
+    "next_digest_at": "2026-12-02T00:00:00+00:00",
     "status": "success",
     "upload_status": "success",
     "error_message": "",
-    "last_completed_at": "2026-11-30T00:04:20.927723+00:00",
-    "story_count": 11,
-    "duration_seconds": 98,
-    "video_path": "/Users/larryseyer/JTFNews/video/2026-11-29-daily-digest.mp4",
-    "youtube_id": "6TB9N3wLsZM",
-    "youtube_url": "https://youtube.com/watch?v=6TB9N3wLsZM",
-    "archive_org_id": "jtf-news-2026-11-28",
-    "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp3",
-    "archive_video_url": "https://archive.org/download/jtf-news-2026-11-28/2026-11-28-daily-digest.mp4",
+    "last_completed_at": "2026-12-01T00:06:20.904753+00:00",
+    "story_count": 20,
+    "duration_seconds": 164,
+    "video_path": "/Users/larryseyer/JTFNews/video/2026-11-30-daily-digest.mp4",
+    "youtube_id": "xnjlMPaSllo",
+    "youtube_url": "https://youtube.com/watch?v=xnjlMPaSllo",
+    "archive_org_id": "jtf-news-2026-11-30",
+    "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-30/2026-11-30-daily-digest.mp3",
+    "archive_video_url": "https://archive.org/download/jtf-news-2026-11-30/2026-11-30-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
