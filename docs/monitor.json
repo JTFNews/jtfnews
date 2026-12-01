@@ -1,42 +1,43 @@
 {
-  "timestamp": "2026-12-01T21:26:43.910017+00:00",
+  "timestamp": "2026-12-01T21:31:15.774844+00:00",
+  "web_refresh_at": "2026-12-01T21:31:15.774844+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3381457,
+  "uptime_seconds": 3381728,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 1879,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 1880,
+    "duration_seconds": 66.0,
+    "headlines_scraped": 187,
+    "headlines_processed": 12,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 19,
-        "cost_usd": 0.051750000000000004,
+        "calls": 20,
+        "cost_usd": 0.056010000000000004,
         "details": {
-          "characters": 1725
+          "characters": 1867
         }
       },
       "claude": {
-        "calls": 804,
-        "cost_usd": 0.30299349999999986,
+        "calls": 823,
+        "cost_usd": 0.30930224999999995,
         "details": {
-          "input_tokens": 733349,
-          "output_tokens": 95725
+          "input_tokens": 748284,
+          "output_tokens": 97785
         }
       }
     },
-    "total_usd": 0.3547,
+    "total_usd": 0.3653,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 22.0
+    "budget_pct": 22.6
   },
   "queue": {
-    "size": 62,
-    "oldest_item_age_hours": 23.9
+    "size": 64,
+    "oldest_item_age_hours": 24.0
   },
   "stories_today": 17,
   "sources": {
@@ -48,7 +49,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-11-30/2026-11-30-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-11-30/2026-11-30-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
