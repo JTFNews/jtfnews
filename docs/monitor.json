@@ -1,13 +1,14 @@
 {
-  "timestamp": "2026-12-05T02:55:55.462149+00:00",
+  "timestamp": "2026-12-05T03:02:30.178657+00:00",
+  "web_refresh_at": "2026-12-05T03:02:30.178657+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3660408,
+  "uptime_seconds": 3660803,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2035,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2036,
+    "duration_seconds": 142.1,
+    "headlines_scraped": 147,
+    "headlines_processed": 3,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -21,34 +22,57 @@
         }
       },
       "claude": {
-        "calls": 272,
-        "cost_usd": 0.10688599999999995,
+        "calls": 275,
+        "cost_usd": 0.10826649999999995,
         "details": {
-          "input_tokens": 261079,
-          "output_tokens": 33293
+          "input_tokens": 264486,
+          "output_tokens": 33716
         }
       }
     },
-    "total_usd": 0.1247,
+    "total_usd": 0.1261,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.7
+    "budget_pct": 7.8
   },
   "queue": {
     "size": 75,
-    "oldest_item_age_hours": 23.9
+    "oldest_item_age_hours": 24.0
   },
   "stories_today": 3,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "France 24"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-05T03:00:38.041264+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: BBC News fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2026-12-05T03:01:09.284968+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: NPR fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2026-12-05T03:01:40.568692+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: The Guardian fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2026-12-05T03:01:57.023602+00:00",
+      "level": "WARNING",
+      "message": "robots.txt blocks: https://www.france24.com/en/"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 27,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +91,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-04/2026-12-04-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-04/2026-12-04-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
