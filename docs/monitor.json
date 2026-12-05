@@ -1,16 +1,15 @@
 {
-  "timestamp": "2026-12-05T04:00:52.551258+00:00",
-  "web_refresh_at": "2026-12-05T04:00:52.551258+00:00",
+  "timestamp": "2026-12-05T04:05:54.229013+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3664305,
+  "uptime_seconds": 3664607,
   "availability_pct": 100.0,
   "cycle": {
     "number": 2038,
-    "duration_seconds": 43.8,
-    "headlines_scraped": 187,
-    "headlines_processed": 6,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
-    "stories_queued": 1
+    "stories_queued": 0
   },
   "api_costs": {
     "today": {
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 72,
-    "oldest_item_age_hours": 24.0
+    "oldest_item_age_hours": 24.1
   },
   "stories_today": 3,
   "sources": {
@@ -45,27 +44,11 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [
-    {
-      "timestamp": "2026-12-05T03:01:09.284968+00:00",
-      "level": "WARNING",
-      "message": "Watchdog: NPR fetch exceeded 30s; skipping"
-    },
-    {
-      "timestamp": "2026-12-05T03:01:40.568692+00:00",
-      "level": "WARNING",
-      "message": "Watchdog: The Guardian fetch exceeded 30s; skipping"
-    },
-    {
-      "timestamp": "2026-12-05T03:01:57.023602+00:00",
-      "level": "WARNING",
-      "message": "robots.txt blocks: https://www.france24.com/en/"
-    }
-  ],
+  "recent_errors": [],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 29,
+    "next_cycle_minutes": 24,
     "degraded_services": []
   },
   "daily_digest": {
@@ -84,12 +67,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-04/2026-12-04-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-04/2026-12-04-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
