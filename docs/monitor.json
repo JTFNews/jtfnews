@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-08T19:27:08.504330+00:00",
+  "timestamp": "2026-12-08T19:33:17.956690+00:00",
+  "web_refresh_at": "2026-12-08T19:33:17.956690+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3979081,
+  "uptime_seconds": 3979451,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2212,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2213,
+    "duration_seconds": 179.4,
+    "headlines_scraped": 132,
+    "headlines_processed": 12,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
@@ -21,34 +22,92 @@
         }
       },
       "claude": {
-        "calls": 719,
-        "cost_usd": 0.27956000000000003,
+        "calls": 724,
+        "cost_usd": 0.28142425000000004,
         "details": {
-          "input_tokens": 674275,
-          "output_tokens": 88793
+          "input_tokens": 679002,
+          "output_tokens": 89339
         }
       }
     },
-    "total_usd": 0.3355,
+    "total_usd": 0.3373,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 20.8
+    "budget_pct": 20.9
   },
   "queue": {
-    "size": 63,
-    "oldest_item_age_hours": 24.4
+    "size": 64,
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 13,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 15,
+    "failed": [
+      "European Commission",
+      "UN News",
+      "Government of Canada",
+      "World Health Organization",
+      "CDC Newsroom",
+      "ProPublica"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-08T19:32:38.893064+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 3/4): Connection error.. Retrying in 4.0s..."
+    },
+    {
+      "timestamp": "2026-12-08T19:32:44.744628+00:00",
+      "level": "ERROR",
+      "message": "_call_claude_extract_fact failed after 4 attempts: Connection error."
+    },
+    {
+      "timestamp": "2026-12-08T19:32:44.744850+00:00",
+      "level": "ERROR",
+      "message": "Claude API error: Connection error."
+    },
+    {
+      "timestamp": "2026-12-08T19:32:46.500517+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 1/4): Connection error.. Retrying in 1.0s..."
+    },
+    {
+      "timestamp": "2026-12-08T19:32:49.393520+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 2/4): Connection error.. Retrying in 2.0s..."
+    },
+    {
+      "timestamp": "2026-12-08T19:32:57.382300+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 3/4): Connection error.. Retrying in 4.0s..."
+    },
+    {
+      "timestamp": "2026-12-08T19:33:03.115036+00:00",
+      "level": "ERROR",
+      "message": "_call_claude_extract_fact failed after 4 attempts: Connection error."
+    },
+    {
+      "timestamp": "2026-12-08T19:33:03.115215+00:00",
+      "level": "ERROR",
+      "message": "Claude API error: Connection error."
+    },
+    {
+      "timestamp": "2026-12-08T19:33:04.927542+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 1/4): Connection error.. Retrying in 1.0s..."
+    },
+    {
+      "timestamp": "2026-12-08T19:33:07.941659+00:00",
+      "level": "WARNING",
+      "message": "_call_claude_extract_fact failed (attempt 2/4): Connection error.. Retrying in 2.0s..."
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 26,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +126,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
