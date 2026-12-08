@@ -1,14 +1,13 @@
 {
-  "timestamp": "2026-12-08T20:31:06.654841+00:00",
-  "web_refresh_at": "2026-12-08T20:31:06.654841+00:00",
+  "timestamp": "2026-12-08T20:36:08.822568+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3982919,
+  "uptime_seconds": 3983221,
   "availability_pct": 100.0,
   "cycle": {
     "number": 2215,
-    "duration_seconds": 55.9,
-    "headlines_scraped": 185,
-    "headlines_processed": 10,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 61,
-    "oldest_item_age_hours": 23.5
+    "oldest_item_age_hours": 23.6
   },
   "stories_today": 13,
   "sources": {
@@ -45,62 +44,11 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [
-    {
-      "timestamp": "2026-12-08T19:32:38.893064+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 3/4): Connection error.. Retrying in 4.0s..."
-    },
-    {
-      "timestamp": "2026-12-08T19:32:44.744628+00:00",
-      "level": "ERROR",
-      "message": "_call_claude_extract_fact failed after 4 attempts: Connection error."
-    },
-    {
-      "timestamp": "2026-12-08T19:32:44.744850+00:00",
-      "level": "ERROR",
-      "message": "Claude API error: Connection error."
-    },
-    {
-      "timestamp": "2026-12-08T19:32:46.500517+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 1/4): Connection error.. Retrying in 1.0s..."
-    },
-    {
-      "timestamp": "2026-12-08T19:32:49.393520+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 2/4): Connection error.. Retrying in 2.0s..."
-    },
-    {
-      "timestamp": "2026-12-08T19:32:57.382300+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 3/4): Connection error.. Retrying in 4.0s..."
-    },
-    {
-      "timestamp": "2026-12-08T19:33:03.115036+00:00",
-      "level": "ERROR",
-      "message": "_call_claude_extract_fact failed after 4 attempts: Connection error."
-    },
-    {
-      "timestamp": "2026-12-08T19:33:03.115215+00:00",
-      "level": "ERROR",
-      "message": "Claude API error: Connection error."
-    },
-    {
-      "timestamp": "2026-12-08T19:33:04.927542+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 1/4): Connection error.. Retrying in 1.0s..."
-    },
-    {
-      "timestamp": "2026-12-08T19:33:07.941659+00:00",
-      "level": "WARNING",
-      "message": "_call_claude_extract_fact failed (attempt 2/4): Connection error.. Retrying in 2.0s..."
-    }
-  ],
+  "recent_errors": [],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 28,
+    "next_cycle_minutes": 23,
     "degraded_services": []
   },
   "daily_digest": {
@@ -119,12 +67,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
