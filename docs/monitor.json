@@ -1,13 +1,14 @@
 {
-  "timestamp": "2026-12-08T19:58:28.446864+00:00",
+  "timestamp": "2026-12-08T20:00:57.957339+00:00",
+  "web_refresh_at": "2026-12-08T20:00:57.957339+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 3980961,
+  "uptime_seconds": 3981111,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2213,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2214,
+    "duration_seconds": 47.3,
+    "headlines_scraped": 185,
+    "headlines_processed": 7,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -21,18 +22,18 @@
         }
       },
       "claude": {
-        "calls": 724,
-        "cost_usd": 0.28142425000000004,
+        "calls": 731,
+        "cost_usd": 0.28475825,
         "details": {
-          "input_tokens": 679002,
-          "output_tokens": 89339
+          "input_tokens": 686978,
+          "output_tokens": 90411
         }
       }
     },
-    "total_usd": 0.3373,
+    "total_usd": 0.3407,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 20.9
+    "budget_pct": 21.1
   },
   "queue": {
     "size": 64,
@@ -41,15 +42,8 @@
   "stories_today": 13,
   "sources": {
     "total": 21,
-    "successful": 15,
-    "failed": [
-      "European Commission",
-      "UN News",
-      "Government of Canada",
-      "World Health Organization",
-      "CDC Newsroom",
-      "ProPublica"
-    ]
+    "successful": 21,
+    "failed": []
   },
   "recent_errors": [
     {
@@ -106,7 +100,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 1,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -125,5 +119,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-07/2026-12-07-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
