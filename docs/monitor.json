@@ -1,44 +1,45 @@
 {
-  "timestamp": "2026-12-10T05:55:57.438477+00:00",
+  "timestamp": "2026-12-10T06:01:30.871585+00:00",
+  "web_refresh_at": "2026-12-10T06:01:30.871585+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4103210,
+  "uptime_seconds": 4103543,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2281,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 2282,
+    "duration_seconds": 81.8,
+    "headlines_scraped": 187,
+    "headlines_processed": 13,
+    "stories_published": 1,
+    "stories_queued": 1
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 8,
-        "cost_usd": 0.02532,
+        "calls": 9,
+        "cost_usd": 0.02958,
         "details": {
-          "characters": 844
+          "characters": 986
         }
       },
       "claude": {
-        "calls": 315,
-        "cost_usd": 0.12028949999999994,
+        "calls": 333,
+        "cost_usd": 0.1272339999999999,
         "details": {
-          "input_tokens": 294623,
-          "output_tokens": 37307
+          "input_tokens": 310726,
+          "output_tokens": 39642
         }
       }
     },
-    "total_usd": 0.1456,
+    "total_usd": 0.1568,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 9.0
+    "budget_pct": 9.7
   },
   "queue": {
     "size": 73,
-    "oldest_item_age_hours": 22.9
+    "oldest_item_age_hours": 23.0
   },
-  "stories_today": 6,
+  "stories_today": 7,
   "sources": {
     "total": 21,
     "successful": 21,
@@ -48,7 +49,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-09/2026-12-09-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-09/2026-12-09-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
