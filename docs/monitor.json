@@ -1,14 +1,13 @@
 {
-  "timestamp": "2026-12-10T17:00:54.420323+00:00",
-  "web_refresh_at": "2026-12-10T17:00:54.420323+00:00",
+  "timestamp": "2026-12-10T17:21:05.720246+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4143107,
+  "uptime_seconds": 4144318,
   "availability_pct": 100.0,
   "cycle": {
     "number": 2304,
-    "duration_seconds": 43.5,
-    "headlines_scraped": 186,
-    "headlines_processed": 5,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 76,
-    "oldest_item_age_hours": 24.0
+    "oldest_item_age_hours": 24.3
   },
   "stories_today": 11,
   "sources": {
@@ -47,7 +46,17 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-12-10T16:06:20.254953+00:00",
+      "timestamp": "2026-12-10T17:06:00.391317+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 500"
+    },
+    {
+      "timestamp": "2026-12-10T17:11:03.602971+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 500"
+    },
+    {
+      "timestamp": "2026-12-10T17:16:05.581745+00:00",
       "level": "WARNING",
       "message": "GitHub API error for docs/monitor.json: 500"
     }
@@ -55,7 +64,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 29,
+    "next_cycle_minutes": 9,
     "degraded_services": []
   },
   "daily_digest": {
@@ -74,12 +83,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-09/2026-12-09-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-09/2026-12-09-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
