@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-13T02:26:01.653077+00:00",
+  "timestamp": "2026-12-13T02:44:18.872410+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4349814,
+  "uptime_seconds": 4350911,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2418,
+    "number": 2419,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -21,22 +21,22 @@
         }
       },
       "claude": {
-        "calls": 247,
-        "cost_usd": 0.09917174999999999,
+        "calls": 249,
+        "cost_usd": 0.10010799999999999,
         "details": {
-          "input_tokens": 242057,
-          "output_tokens": 30926
+          "input_tokens": 244337,
+          "output_tokens": 31219
         }
       }
     },
-    "total_usd": 0.1221,
+    "total_usd": 0.123,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
     "budget_pct": 7.6
   },
   "queue": {
     "size": 24,
-    "oldest_item_age_hours": 23.9
+    "oldest_item_age_hours": 24.2
   },
   "stories_today": 6,
   "sources": {
@@ -44,11 +44,22 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-13T02:33:24.044189+00:00",
+      "level": "WARNING",
+      "message": "Error pushing docs/monitor.json to GitHub: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))"
+    },
+    {
+      "timestamp": "2026-12-13T02:39:18.730432+00:00",
+      "level": "WARNING",
+      "message": "Error pushing docs/monitor.json to GitHub: ('Connection aborted.', TimeoutError(60, 'Operation timed out'))"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 16,
     "degraded_services": []
   },
   "daily_digest": {
