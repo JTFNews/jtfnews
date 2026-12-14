@@ -1,44 +1,45 @@
 {
-  "timestamp": "2026-12-14T12:56:20.781735+00:00",
+  "timestamp": "2026-12-14T13:01:24.030559+00:00",
+  "web_refresh_at": "2026-12-14T13:01:24.030559+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4474033,
+  "uptime_seconds": 4474337,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2487,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
-    "stories_queued": 0
+    "number": 2488,
+    "duration_seconds": 73.1,
+    "headlines_scraped": 186,
+    "headlines_processed": 11,
+    "stories_published": 1,
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 16,
-        "cost_usd": 0.05064,
+        "calls": 18,
+        "cost_usd": 0.05687999999999999,
         "details": {
-          "characters": 1688
+          "characters": 1896
         }
       },
       "claude": {
-        "calls": 473,
-        "cost_usd": 0.18022625000000014,
+        "calls": 495,
+        "cost_usd": 0.18639650000000016,
         "details": {
-          "input_tokens": 434725,
-          "output_tokens": 57236
+          "input_tokens": 449571,
+          "output_tokens": 59203
         }
       }
     },
-    "total_usd": 0.2309,
+    "total_usd": 0.2433,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 14.3
+    "budget_pct": 15.1
   },
   "queue": {
-    "size": 35,
-    "oldest_item_age_hours": 23.4
+    "size": 36,
+    "oldest_item_age_hours": 23.5
   },
-  "stories_today": 12,
+  "stories_today": 13,
   "sources": {
     "total": 21,
     "successful": 21,
@@ -48,7 +49,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-13/2026-12-13-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-13/2026-12-13-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
