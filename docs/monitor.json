@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-15T12:26:21.536242+00:00",
+  "timestamp": "2026-12-15T12:30:56.473942+00:00",
+  "web_refresh_at": "2026-12-15T12:30:56.473942+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4558634,
+  "uptime_seconds": 4558909,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2534,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2535,
+    "duration_seconds": 45.9,
+    "headlines_scraped": 186,
+    "headlines_processed": 7,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
@@ -21,22 +22,22 @@
         }
       },
       "claude": {
-        "calls": 434,
-        "cost_usd": 0.17073900000000009,
+        "calls": 442,
+        "cost_usd": 0.17405775000000007,
         "details": {
-          "input_tokens": 412591,
-          "output_tokens": 54073
+          "input_tokens": 420731,
+          "output_tokens": 55100
         }
       }
     },
-    "total_usd": 0.1992,
+    "total_usd": 0.2025,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 12.4
+    "budget_pct": 12.6
   },
   "queue": {
-    "size": 77,
-    "oldest_item_age_hours": 23.4
+    "size": 79,
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 9,
   "sources": {
@@ -46,11 +47,6 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-12-15T11:30:27.556651+00:00",
-      "level": "WARNING",
-      "message": "robots.txt blocks: https://www.defense.gov/News/"
-    },
-    {
       "timestamp": "2026-12-15T11:40:58.182706+00:00",
       "level": "WARNING",
       "message": "GitHub API error for docs/monitor.json: 500"
@@ -59,7 +55,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -78,5 +74,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-14/2026-12-14-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-14/2026-12-14-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
