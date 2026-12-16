@@ -1,14 +1,13 @@
 {
-  "timestamp": "2026-12-16T03:01:33.148995+00:00",
-  "web_refresh_at": "2026-12-16T03:01:33.148995+00:00",
+  "timestamp": "2026-12-16T03:11:47.250716+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4611146,
+  "uptime_seconds": 4611760,
   "availability_pct": 100.0,
   "cycle": {
     "number": 2564,
-    "duration_seconds": 79.4,
-    "headlines_scraped": 185,
-    "headlines_processed": 6,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 76,
-    "oldest_item_age_hours": 23.5
+    "oldest_item_age_hours": 23.7
   },
   "stories_today": 6,
   "sources": {
@@ -55,12 +54,17 @@
       "timestamp": "2026-12-16T03:00:57.830950+00:00",
       "level": "WARNING",
       "message": "Watchdog: Congress.gov fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2026-12-16T03:06:47.105386+00:00",
+      "level": "WARNING",
+      "message": "Error pushing docs/monitor.json to GitHub: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/JTFNews/jtfnews/contents/docs/monitor.json (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:1129)')))"
     }
   ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 28,
+    "next_cycle_minutes": 18,
     "degraded_services": []
   },
   "daily_digest": {
@@ -79,12 +83,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-15/2026-12-15-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-15/2026-12-15-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
