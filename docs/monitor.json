@@ -1,90 +1,51 @@
 {
-  "timestamp": "2026-12-16T21:27:16.263852+00:00",
+  "timestamp": "2026-12-16T21:31:26.330964+00:00",
+  "web_refresh_at": "2026-12-16T21:31:26.330964+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4677489,
+  "uptime_seconds": 4677739,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2600,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
+    "number": 2601,
+    "duration_seconds": 76.3,
+    "headlines_scraped": 186,
+    "headlines_processed": 13,
+    "stories_published": 1,
     "stories_queued": 0
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 21,
-        "cost_usd": 0.0684,
+        "calls": 23,
+        "cost_usd": 0.07929,
         "details": {
-          "characters": 2280
+          "characters": 2643
         }
       },
       "claude": {
-        "calls": 828,
-        "cost_usd": 0.30793849999999984,
+        "calls": 848,
+        "cost_usd": 0.3147924999999998,
         "details": {
-          "input_tokens": 757684,
-          "output_tokens": 94814
+          "input_tokens": 774445,
+          "output_tokens": 96945
         }
       }
     },
-    "total_usd": 0.3763,
+    "total_usd": 0.3941,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 23.3
+    "budget_pct": 24.4
   },
   "queue": {
-    "size": 75,
-    "oldest_item_age_hours": 24.4
+    "size": 73,
+    "oldest_item_age_hours": 24.0
   },
-  "stories_today": 18,
+  "stories_today": 19,
   "sources": {
     "total": 21,
     "successful": 21,
     "failed": []
   },
   "recent_errors": [
-    {
-      "timestamp": "2026-12-16T21:00:59.468228+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-15 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.468407+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-14 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.468572+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-13 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.468725+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-12 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.468876+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-11 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.469026+00:00",
-      "level": "WARNING",
-      "message": "load_digest_video_ids_from_feed: 2026-12-10 has no <link>, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:00:59.469468+00:00",
-      "level": "WARNING",
-      "message": "propagate_correction_to_youtube: no YouTube video for 2026-12-16, skipping"
-    },
-    {
-      "timestamp": "2026-12-16T21:02:08.220693+00:00",
-      "level": "WARNING",
-      "message": "GitHub API error for docs/monitor.json: 409"
-    },
     {
       "timestamp": "2026-12-16T21:07:10.490377+00:00",
       "level": "WARNING",
@@ -94,12 +55,52 @@
       "timestamp": "2026-12-16T21:12:12.472383+00:00",
       "level": "WARNING",
       "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:17.415035+00:00",
+      "level": "WARNING",
+      "message": "Correction needed: The new verified fact states three UN peacekeepers"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.255694+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-15 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.255841+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-14 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.258105+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-13 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.258254+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-12 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.258402+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-11 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.258525+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-10 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-16T21:31:23.258859+00:00",
+      "level": "WARNING",
+      "message": "propagate_correction_to_youtube: no YouTube video for 2026-12-16, skipping"
     }
   ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 2,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -118,5 +119,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-15/2026-12-15-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-15/2026-12-15-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
