@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T07:26:11.213861+00:00",
+  "timestamp": "2026-12-16T07:36:11.184500+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4627024,
+  "uptime_seconds": 4627624,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2572,
+    "number": 2573,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -21,22 +21,22 @@
         }
       },
       "claude": {
-        "calls": 363,
-        "cost_usd": 0.13779599999999995,
+        "calls": 371,
+        "cost_usd": 0.14162024999999995,
         "details": {
-          "input_tokens": 339479,
-          "output_tokens": 42341
+          "input_tokens": 348611,
+          "output_tokens": 43574
         }
       }
     },
-    "total_usd": 0.1631,
+    "total_usd": 0.1669,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 10.1
+    "budget_pct": 10.3
   },
   "queue": {
-    "size": 77,
-    "oldest_item_age_hours": 24.4
+    "size": 76,
+    "oldest_item_age_hours": 23.6
   },
   "stories_today": 7,
   "sources": {
@@ -44,11 +44,17 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-16T07:31:11.039100+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 403"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 23,
     "degraded_services": []
   },
   "daily_digest": {
