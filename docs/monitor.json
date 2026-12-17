@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-17T15:56:22.562787+00:00",
+  "timestamp": "2026-12-17T16:06:32.277487+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4744035,
+  "uptime_seconds": 4744645,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2638,
+    "number": 2639,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -21,22 +21,22 @@
         }
       },
       "claude": {
-        "calls": 594,
-        "cost_usd": 0.22303449999999986,
+        "calls": 618,
+        "cost_usd": 0.23281549999999981,
         "details": {
-          "input_tokens": 544103,
-          "output_tokens": 69607
+          "input_tokens": 566852,
+          "output_tokens": 72882
         }
       }
     },
-    "total_usd": 0.2717,
+    "total_usd": 0.2815,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 16.8
+    "budget_pct": 17.5
   },
   "queue": {
     "size": 77,
-    "oldest_item_age_hours": 24.4
+    "oldest_item_age_hours": 24.1
   },
   "stories_today": 11,
   "sources": {
@@ -44,11 +44,17 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-17T16:01:32.140148+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 500"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 23,
     "degraded_services": []
   },
   "daily_digest": {
