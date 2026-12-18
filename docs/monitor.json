@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-18T14:26:04.933841+00:00",
+  "timestamp": "2026-12-18T14:30:53.086032+00:00",
+  "web_refresh_at": "2026-12-18T14:30:53.086032+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4825018,
+  "uptime_seconds": 4825306,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2683,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2684,
+    "duration_seconds": 43.4,
+    "headlines_scraped": 185,
+    "headlines_processed": 6,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 3
   },
   "api_costs": {
     "today": {
@@ -21,22 +22,22 @@
         }
       },
       "claude": {
-        "calls": 509,
-        "cost_usd": 0.19208100000000014,
+        "calls": 520,
+        "cost_usd": 0.19512950000000012,
         "details": {
-          "input_tokens": 471134,
-          "output_tokens": 59438
+          "input_tokens": 479293,
+          "output_tokens": 60245
         }
       }
     },
-    "total_usd": 0.2228,
+    "total_usd": 0.2258,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 13.8
+    "budget_pct": 14.0
   },
   "queue": {
-    "size": 78,
-    "oldest_item_age_hours": 24.4
+    "size": 80,
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 10,
   "sources": {
@@ -48,7 +49,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-16/2026-12-16-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-16/2026-12-16-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
