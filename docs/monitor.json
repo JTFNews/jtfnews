@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-18T22:56:02.270052+00:00",
+  "timestamp": "2026-12-18T23:21:30.609690+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 4855615,
+  "uptime_seconds": 4857143,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2700,
+    "number": 2701,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -14,41 +14,92 @@
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 19,
-        "cost_usd": 0.04938000000000001,
+        "calls": 21,
+        "cost_usd": 0.059910000000000005,
         "details": {
-          "characters": 1646
+          "characters": 1997
         }
       },
       "claude": {
-        "calls": 766,
-        "cost_usd": 0.2868765000000001,
+        "calls": 784,
+        "cost_usd": 0.2930622500000001,
         "details": {
-          "input_tokens": 703571,
-          "output_tokens": 88787
+          "input_tokens": 718224,
+          "output_tokens": 90805
         }
       }
     },
-    "total_usd": 0.3363,
+    "total_usd": 0.353,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 20.8
+    "budget_pct": 21.9
   },
   "queue": {
-    "size": 69,
+    "size": 68,
     "oldest_item_age_hours": 24.4
   },
-  "stories_today": 15,
+  "stories_today": 16,
   "sources": {
     "total": 21,
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-18T23:00:58.421632+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-17 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:00:58.421784+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-16 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:00:58.421906+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-15 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:00:58.422046+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-14 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:00:58.422159+00:00",
+      "level": "WARNING",
+      "message": "load_digest_video_ids_from_feed: 2026-12-13 has no <link>, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:00:58.422479+00:00",
+      "level": "WARNING",
+      "message": "propagate_correction_to_youtube: no YouTube video for 2026-12-18, skipping"
+    },
+    {
+      "timestamp": "2026-12-18T23:01:24.220985+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-18T23:06:26.200526+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-18T23:11:28.182391+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-18T23:16:30.468343+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 8,
     "degraded_services": []
   },
   "daily_digest": {
