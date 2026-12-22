@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-22T01:25:58.188055+00:00",
+  "timestamp": "2026-12-22T01:30:50.966905+00:00",
+  "web_refresh_at": "2026-12-22T01:30:50.966905+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5123811,
+  "uptime_seconds": 5124104,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 2849,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 2850,
+    "duration_seconds": 41.2,
+    "headlines_scraped": 187,
+    "headlines_processed": 4,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 1
   },
   "api_costs": {
     "today": {
@@ -21,22 +22,22 @@
         }
       },
       "claude": {
-        "calls": 243,
-        "cost_usd": 0.09331299999999994,
+        "calls": 250,
+        "cost_usd": 0.09538549999999994,
         "details": {
-          "input_tokens": 228427,
-          "output_tokens": 28965
+          "input_tokens": 233607,
+          "output_tokens": 29587
         }
       }
     },
-    "total_usd": 0.1145,
+    "total_usd": 0.1166,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.1
+    "budget_pct": 7.2
   },
   "queue": {
-    "size": 69,
-    "oldest_item_age_hours": 22.9
+    "size": 70,
+    "oldest_item_age_hours": 23.0
   },
   "stories_today": 5,
   "sources": {
@@ -45,16 +46,6 @@
     "failed": []
   },
   "recent_errors": [
-    {
-      "timestamp": "2026-12-22T00:26:06.744451+00:00",
-      "level": "WARNING",
-      "message": "GitHub API error for docs/monitor.json: 409"
-    },
-    {
-      "timestamp": "2026-12-22T00:30:38.874592+00:00",
-      "level": "WARNING",
-      "message": "GitHub API error for docs/monitor.json: 409"
-    },
     {
       "timestamp": "2026-12-22T00:35:40.854551+00:00",
       "level": "WARNING",
@@ -84,7 +75,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -103,5 +94,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-20/2026-12-20-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-20/2026-12-20-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
