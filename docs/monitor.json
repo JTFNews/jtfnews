@@ -1,13 +1,14 @@
 {
-  "timestamp": "2026-12-25T12:56:03.502112+00:00",
+  "timestamp": "2026-12-25T13:01:04.930526+00:00",
+  "web_refresh_at": "2026-12-25T13:01:04.930526+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5424416,
+  "uptime_seconds": 5424718,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3015,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3016,
+    "duration_seconds": 55.2,
+    "headlines_scraped": 186,
+    "headlines_processed": 10,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -21,22 +22,22 @@
         }
       },
       "claude": {
-        "calls": 318,
-        "cost_usd": 0.12169099999999994,
+        "calls": 328,
+        "cost_usd": 0.12628024999999993,
         "details": {
-          "input_tokens": 297419,
-          "output_tokens": 37869
+          "input_tokens": 308841,
+          "output_tokens": 39256
         }
       }
     },
-    "total_usd": 0.1513,
+    "total_usd": 0.1559,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 9.4
+    "budget_pct": 9.7
   },
   "queue": {
     "size": 35,
-    "oldest_item_age_hours": 23.9
+    "oldest_item_age_hours": 24.0
   },
   "stories_today": 8,
   "sources": {
@@ -44,17 +45,11 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [
-    {
-      "timestamp": "2026-12-25T12:00:29.245819+00:00",
-      "level": "WARNING",
-      "message": "robots.txt blocks: https://www.parliament.uk/business/news/"
-    }
-  ],
+  "recent_errors": [],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -73,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-24/2026-12-24-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-24/2026-12-24-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
