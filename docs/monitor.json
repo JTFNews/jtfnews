@@ -1,15 +1,16 @@
 {
-  "timestamp": "2026-12-26T21:26:01.227094+00:00",
+  "timestamp": "2026-12-26T21:31:18.258031+00:00",
+  "web_refresh_at": "2026-12-26T21:31:18.258031+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5541414,
+  "uptime_seconds": 5541731,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3080,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3081,
+    "duration_seconds": 69.7,
+    "headlines_scraped": 186,
+    "headlines_processed": 10,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 2
   },
   "api_costs": {
     "today": {
@@ -21,34 +22,42 @@
         }
       },
       "claude": {
-        "calls": 512,
-        "cost_usd": 0.18255799999999991,
+        "calls": 525,
+        "cost_usd": 0.18752149999999992,
         "details": {
-          "input_tokens": 451507,
-          "output_tokens": 55745
+          "input_tokens": 463396,
+          "output_tokens": 57338
         }
       }
     },
-    "total_usd": 0.2231,
+    "total_usd": 0.2281,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 13.8
+    "budget_pct": 14.1
   },
   "queue": {
-    "size": 21,
-    "oldest_item_age_hours": 21.3
+    "size": 23,
+    "oldest_item_age_hours": 21.4
   },
   "stories_today": 14,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "Congress.gov"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-26T21:30:38.240315+00:00",
+      "level": "WARNING",
+      "message": "Failed to fetch from Congress.gov: 403 Client Error: Forbidden for url: https://www.congress.gov/"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +76,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-25/2026-12-25-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-25/2026-12-25-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
