@@ -1,14 +1,13 @@
 {
-  "timestamp": "2026-12-26T01:00:53.214585+00:00",
-  "web_refresh_at": "2026-12-26T01:00:53.214585+00:00",
+  "timestamp": "2026-12-26T01:05:54.514411+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5467906,
+  "uptime_seconds": 5468207,
   "availability_pct": 100.0,
   "cycle": {
     "number": 3040,
-    "duration_seconds": 40.9,
-    "headlines_scraped": 186,
-    "headlines_processed": 5,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 26,
-    "oldest_item_age_hours": 24.0
+    "oldest_item_age_hours": 24.1
   },
   "stories_today": 4,
   "sources": {
@@ -47,21 +46,6 @@
   },
   "recent_errors": [
     {
-      "timestamp": "2026-12-26T00:04:50.574883+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 1/4):  error uploading 2026-12-25-daily-digest.mp3 to jtf-news-2026-12-25, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 2.0s..."
-    },
-    {
-      "timestamp": "2026-12-26T00:05:02.865043+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 2/4):  error uploading 2026-12-25-daily-digest.mp3 to jtf-news-2026-12-25, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 4.0s..."
-    },
-    {
-      "timestamp": "2026-12-26T00:05:51.634278+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 3/4):  error uploading 2026-12-25-daily-digest.mp4 to jtf-news-2026-12-25, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 8.0s..."
-    },
-    {
       "timestamp": "2026-12-26T00:06:39.525540+00:00",
       "level": "ERROR",
       "message": "Error deleting audio archive 2026-09-11: [Errno 13] Permission denied: '/Users/larryseyer/JTFNews/audio/archive/2026-09-11/f3559d7907bf.mp3'"
@@ -70,7 +54,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 29,
+    "next_cycle_minutes": 24,
     "degraded_services": []
   },
   "daily_digest": {
@@ -89,12 +73,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-25/2026-12-25-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-25/2026-12-25-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
