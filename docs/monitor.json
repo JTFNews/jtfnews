@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-27T01:05:49.425615+00:00",
+  "timestamp": "2026-12-27T01:10:51.103913+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5554602,
+  "uptime_seconds": 5554904,
   "availability_pct": 100.0,
   "cycle": {
     "number": 3088,
@@ -36,7 +36,7 @@
   },
   "queue": {
     "size": 39,
-    "oldest_item_age_hours": 20.1
+    "oldest_item_age_hours": 20.2
   },
   "stories_today": 5,
   "sources": {
@@ -44,22 +44,11 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [
-    {
-      "timestamp": "2026-12-27T00:05:52.981076+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 1/4):  error uploading 2026-12-26-daily-digest.mp4 to jtf-news-2026-12-26, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 2.0s..."
-    },
-    {
-      "timestamp": "2026-12-27T00:06:51.745381+00:00",
-      "level": "ERROR",
-      "message": "Error deleting audio archive 2026-09-11: [Errno 13] Permission denied: '/Users/larryseyer/JTFNews/audio/archive/2026-09-11/f3559d7907bf.mp3'"
-    }
-  ],
+  "recent_errors": [],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 24,
+    "next_cycle_minutes": 19,
     "degraded_services": []
   },
   "daily_digest": {
