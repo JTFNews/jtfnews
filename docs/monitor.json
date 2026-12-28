@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-28T14:56:16.466148+00:00",
+  "timestamp": "2026-12-28T15:06:14.900917+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5690829,
+  "uptime_seconds": 5691428,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3163,
+    "number": 3164,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -14,41 +14,54 @@
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 10,
-        "cost_usd": 0.03147,
+        "calls": 11,
+        "cost_usd": 0.03381,
         "details": {
-          "characters": 1049
+          "characters": 1127
         }
       },
       "claude": {
-        "calls": 456,
-        "cost_usd": 0.1664235000000001,
+        "calls": 464,
+        "cost_usd": 0.16883525000000013,
         "details": {
-          "input_tokens": 411464,
-          "output_tokens": 50846
+          "input_tokens": 417091,
+          "output_tokens": 51650
         }
       }
     },
-    "total_usd": 0.1979,
+    "total_usd": 0.2026,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 12.3
+    "budget_pct": 12.6
   },
   "queue": {
-    "size": 53,
-    "oldest_item_age_hours": 24.4
+    "size": 52,
+    "oldest_item_age_hours": 23.6
   },
-  "stories_today": 7,
+  "stories_today": 8,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "France 24"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-28T15:00:15.900897+00:00",
+      "level": "WARNING",
+      "message": "robots.txt blocks: https://www.france24.com/en/"
+    },
+    {
+      "timestamp": "2026-12-28T15:01:14.755843+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 500"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 23,
     "degraded_services": []
   },
   "daily_digest": {
