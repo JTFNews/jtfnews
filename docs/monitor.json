@@ -1,14 +1,13 @@
 {
-  "timestamp": "2026-12-28T01:00:45.338239+00:00",
-  "web_refresh_at": "2026-12-28T01:00:45.338239+00:00",
+  "timestamp": "2026-12-28T01:05:46.850409+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5640698,
+  "uptime_seconds": 5640999,
   "availability_pct": 100.0,
   "cycle": {
     "number": 3136,
-    "duration_seconds": 36.2,
-    "headlines_scraped": 187,
-    "headlines_processed": 2,
+    "duration_seconds": 0,
+    "headlines_scraped": 0,
+    "headlines_processed": 0,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -37,7 +36,7 @@
   },
   "queue": {
     "size": 43,
-    "oldest_item_age_hours": 24.0
+    "oldest_item_age_hours": 24.1
   },
   "stories_today": 6,
   "sources": {
@@ -46,16 +45,6 @@
     "failed": []
   },
   "recent_errors": [
-    {
-      "timestamp": "2026-12-28T00:05:16.798013+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 1/4):  error uploading 2026-12-27-daily-digest.mp3 to jtf-news-2026-12-27, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 2.0s..."
-    },
-    {
-      "timestamp": "2026-12-28T00:05:24.492321+00:00",
-      "level": "WARNING",
-      "message": "upload_to_archive_org failed (attempt 2/4):  error uploading 2026-12-27-daily-digest.mp3 to jtf-news-2026-12-27, Please reduce your request rate. - total_tasks_queued exceeds global_limit. Retrying in 4.0s..."
-    },
     {
       "timestamp": "2026-12-28T00:07:32.829900+00:00",
       "level": "WARNING",
@@ -70,7 +59,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 29,
+    "next_cycle_minutes": 24,
     "degraded_services": []
   },
   "daily_digest": {
@@ -89,12 +78,5 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp4",
     "podcast_updated": true
-  },
-  "feedback": {
-    "today_submissions": 0,
-    "today_corrections": 0,
-    "total_submissions": 0,
-    "total_corrections": 0,
-    "total_spam_blocked": 0
   }
 }
