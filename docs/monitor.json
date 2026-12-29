@@ -1,54 +1,63 @@
 {
-  "timestamp": "2026-12-29T05:25:55.078507+00:00",
+  "timestamp": "2026-12-29T05:31:02.588677+00:00",
+  "web_refresh_at": "2026-12-29T05:31:02.588677+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5743008,
+  "uptime_seconds": 5743315,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3192,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
+    "number": 3193,
+    "duration_seconds": 53.2,
+    "headlines_scraped": 177,
+    "headlines_processed": 5,
+    "stories_published": 1,
     "stories_queued": 0
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 4,
-        "cost_usd": 0.013830000000000002,
+        "calls": 5,
+        "cost_usd": 0.016290000000000002,
         "details": {
-          "characters": 461
+          "characters": 543
         }
       },
       "claude": {
-        "calls": 270,
-        "cost_usd": 0.1041325,
+        "calls": 278,
+        "cost_usd": 0.10694125,
         "details": {
-          "input_tokens": 260300,
-          "output_tokens": 31246
+          "input_tokens": 266710,
+          "output_tokens": 32211
         }
       }
     },
-    "total_usd": 0.118,
+    "total_usd": 0.1232,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.3
+    "budget_pct": 7.6
   },
   "queue": {
-    "size": 48,
-    "oldest_item_age_hours": 24.4
+    "size": 46,
+    "oldest_item_age_hours": 23.0
   },
-  "stories_today": 2,
+  "stories_today": 3,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "US Department of Defense"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-29T05:30:27.683637+00:00",
+      "level": "WARNING",
+      "message": "robots.txt blocks: https://www.defense.gov/News/"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +76,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
