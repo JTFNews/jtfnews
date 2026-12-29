@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-28T23:56:13.829945+00:00",
+  "timestamp": "2026-12-29T01:11:00.409779+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5723226,
+  "uptime_seconds": 5727713,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3181,
+    "number": 3184,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -14,55 +14,106 @@
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 15,
-        "cost_usd": 0.04707,
+        "calls": 3,
+        "cost_usd": 0.011430000000000001,
         "details": {
-          "characters": 1569
+          "characters": 381
         }
       },
       "claude": {
-        "calls": 639,
-        "cost_usd": 0.23494774999999996,
+        "calls": 236,
+        "cost_usd": 0.09187799999999997,
         "details": {
-          "input_tokens": 578031,
-          "output_tokens": 72352
+          "input_tokens": 229777,
+          "output_tokens": 27547
         }
       }
     },
-    "total_usd": 0.282,
+    "total_usd": 0.1033,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 17.5
+    "budget_pct": 6.4
   },
   "queue": {
-    "size": 53,
-    "oldest_item_age_hours": 23.8
+    "size": 51,
+    "oldest_item_age_hours": 23.7
   },
-  "stories_today": 11,
+  "stories_today": 1,
   "sources": {
     "total": 21,
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2026-12-29T00:21:39.282461+00:00",
+      "level": "ERROR",
+      "message": "Error deleting audio archive 2026-09-11: [Errno 13] Permission denied: '/Users/larryseyer/JTFNews/audio/archive/2026-09-11/f3559d7907bf.mp3'"
+    },
+    {
+      "timestamp": "2026-12-29T00:28:45.363245+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:30:32.269714+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:35:34.250449+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:40:36.233554+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:45:37.595417+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:50:39.576941+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T00:55:43.089922+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T01:00:58.674138+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2026-12-29T01:06:00.260262+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 19,
     "degraded_services": []
   },
   "daily_digest": {
-    "last_date": "2026-12-27",
-    "next_digest_at": "2026-12-29T00:00:00+00:00",
+    "last_date": "2026-12-28",
+    "next_digest_at": "2026-12-30T00:00:00+00:00",
     "status": "success",
     "upload_status": "success",
     "error_message": "",
-    "last_completed_at": "2026-12-28T00:04:38.726894+00:00",
-    "story_count": 13,
-    "duration_seconds": 117,
-    "video_path": "/Users/larryseyer/JTFNews/video/2026-12-27-daily-digest.mp4",
-    "youtube_id": "1P4G-TEpDH8",
-    "youtube_url": "https://youtube.com/watch?v=1P4G-TEpDH8",
+    "last_completed_at": "2026-12-29T00:04:18.465532+00:00",
+    "story_count": 11,
+    "duration_seconds": 108,
+    "video_path": "/Users/larryseyer/JTFNews/video/2026-12-28-daily-digest.mp4",
+    "youtube_id": "UCpKuw_9aFc",
+    "youtube_url": "https://youtube.com/watch?v=UCpKuw_9aFc",
     "archive_org_id": "jtf-news-2026-12-27",
     "archive_audio_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2026-12-27/2026-12-27-daily-digest.mp4",
