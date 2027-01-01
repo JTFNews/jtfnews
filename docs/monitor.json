@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T01:56:02.152488+00:00",
+  "timestamp": "2027-01-01T02:50:50.043780+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 5989615,
+  "uptime_seconds": 5992903,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3329,
+    "number": 3331,
     "duration_seconds": 0,
     "headlines_scraped": 0,
     "headlines_processed": 0,
@@ -21,22 +21,22 @@
         }
       },
       "claude": {
-        "calls": 271,
-        "cost_usd": 0.09752700000000004,
+        "calls": 279,
+        "cost_usd": 0.09969800000000005,
         "details": {
-          "input_tokens": 240888,
-          "output_tokens": 29844
+          "input_tokens": 246147,
+          "output_tokens": 30529
         }
       }
     },
-    "total_usd": 0.1239,
+    "total_usd": 0.126,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.7
+    "budget_pct": 7.8
   },
   "queue": {
-    "size": 31,
-    "oldest_item_age_hours": 23.9
+    "size": 29,
+    "oldest_item_age_hours": 22.8
   },
   "stories_today": 6,
   "sources": {
@@ -44,11 +44,62 @@
     "successful": 21,
     "failed": []
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2027-01-01T02:00:49.053876+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:05:50.203035+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:10:52.007459+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:15:53.985795+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:20:55.724425+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:25:57.345534+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:30:45.489565+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:35:47.470451+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:40:48.680331+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    },
+    {
+      "timestamp": "2027-01-01T02:45:49.895685+00:00",
+      "level": "WARNING",
+      "message": "GitHub API error for docs/monitor.json: 409"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 9,
     "degraded_services": []
   },
   "daily_digest": {
