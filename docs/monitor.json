@@ -1,15 +1,16 @@
 {
-  "timestamp": "2027-01-02T14:26:07.875463+00:00",
+  "timestamp": "2027-01-02T14:33:09.354733+00:00",
+  "web_refresh_at": "2027-01-02T14:33:09.354733+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 6121020,
+  "uptime_seconds": 6121442,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3402,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3403,
+    "duration_seconds": 179.6,
+    "headlines_scraped": 146,
+    "headlines_processed": 5,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 1
   },
   "api_costs": {
     "today": {
@@ -21,34 +22,62 @@
         }
       },
       "claude": {
-        "calls": 356,
-        "cost_usd": 0.14134499999999997,
+        "calls": 363,
+        "cost_usd": 0.14370924999999998,
         "details": {
-          "input_tokens": 344505,
-          "output_tokens": 44175
+          "input_tokens": 350502,
+          "output_tokens": 44867
         }
       }
     },
-    "total_usd": 0.1669,
+    "total_usd": 0.1692,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 10.3
+    "budget_pct": 10.5
   },
   "queue": {
-    "size": 36,
-    "oldest_item_age_hours": 23.4
+    "size": 37,
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 6,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "Federal Register"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2027-01-02T14:30:49.254290+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: PBS NewsHour fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2027-01-02T14:31:20.509383+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: Irish Times fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2027-01-02T14:31:51.763536+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: White House fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2027-01-02T14:32:23.020211+00:00",
+      "level": "WARNING",
+      "message": "Watchdog: Congress.gov fetch exceeded 30s; skipping"
+    },
+    {
+      "timestamp": "2027-01-02T14:32:39.812191+00:00",
+      "level": "WARNING",
+      "message": "Failed to fetch from Federal Register: 'NoneType' object has no attribute 'replace'"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 26,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +96,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
