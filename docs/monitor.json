@@ -1,15 +1,16 @@
 {
-  "timestamp": "2027-01-02T06:25:56.268074+00:00",
+  "timestamp": "2027-01-02T06:31:00.095622+00:00",
+  "web_refresh_at": "2027-01-02T06:31:00.095622+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 6092209,
+  "uptime_seconds": 6092513,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3386,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3387,
+    "duration_seconds": 51.0,
+    "headlines_scraped": 186,
+    "headlines_processed": 9,
     "stories_published": 0,
-    "stories_queued": 0
+    "stories_queued": 1
   },
   "api_costs": {
     "today": {
@@ -21,30 +22,28 @@
         }
       },
       "claude": {
-        "calls": 271,
-        "cost_usd": 0.10644175000000006,
+        "calls": 281,
+        "cost_usd": 0.11077200000000004,
         "details": {
-          "input_tokens": 262412,
-          "output_tokens": 32671
+          "input_tokens": 272838,
+          "output_tokens": 34050
         }
       }
     },
-    "total_usd": 0.1268,
+    "total_usd": 0.1311,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.9
+    "budget_pct": 8.1
   },
   "queue": {
-    "size": 41,
-    "oldest_item_age_hours": 23.9
+    "size": 42,
+    "oldest_item_age_hours": 24.0
   },
   "stories_today": 4,
   "sources": {
     "total": 21,
-    "successful": 20,
-    "failed": [
-      "France 24"
-    ]
+    "successful": 21,
+    "failed": []
   },
   "recent_errors": [
     {
@@ -56,7 +55,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -75,5 +74,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
