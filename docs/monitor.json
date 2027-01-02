@@ -1,55 +1,51 @@
 {
-  "timestamp": "2027-01-02T15:26:14.433462+00:00",
+  "timestamp": "2027-01-02T15:31:06.197127+00:00",
+  "web_refresh_at": "2027-01-02T15:31:06.197127+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 6124627,
+  "uptime_seconds": 6124919,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3404,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
-    "stories_published": 0,
+    "number": 3405,
+    "duration_seconds": 57.8,
+    "headlines_scraped": 187,
+    "headlines_processed": 8,
+    "stories_published": 1,
     "stories_queued": 0
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 10,
-        "cost_usd": 0.02763,
+        "calls": 11,
+        "cost_usd": 0.03024,
         "details": {
-          "characters": 921
+          "characters": 1008
         }
       },
       "claude": {
-        "calls": 372,
-        "cost_usd": 0.146687,
+        "calls": 383,
+        "cost_usd": 0.15108625,
         "details": {
-          "input_tokens": 357273,
-          "output_tokens": 45895
+          "input_tokens": 367300,
+          "output_tokens": 47409
         }
       }
     },
-    "total_usd": 0.1743,
+    "total_usd": 0.1813,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 10.8
+    "budget_pct": 11.2
   },
   "queue": {
-    "size": 36,
-    "oldest_item_age_hours": 24.4
+    "size": 34,
+    "oldest_item_age_hours": 24.0
   },
-  "stories_today": 7,
+  "stories_today": 8,
   "sources": {
     "total": 21,
     "successful": 21,
     "failed": []
   },
   "recent_errors": [
-    {
-      "timestamp": "2027-01-02T14:30:49.254290+00:00",
-      "level": "WARNING",
-      "message": "Watchdog: PBS NewsHour fetch exceeded 30s; skipping"
-    },
     {
       "timestamp": "2027-01-02T14:31:20.509383+00:00",
       "level": "WARNING",
@@ -74,7 +70,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 3,
+    "next_cycle_minutes": 28,
     "degraded_services": []
   },
   "daily_digest": {
@@ -93,5 +89,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
