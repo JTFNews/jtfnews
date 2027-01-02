@@ -1,42 +1,43 @@
 {
-  "timestamp": "2027-01-02T02:25:52.166411+00:00",
+  "timestamp": "2027-01-02T02:30:49.843567+00:00",
+  "web_refresh_at": "2027-01-02T02:30:49.843567+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 6077805,
+  "uptime_seconds": 6078102,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3378,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3379,
+    "duration_seconds": 41.3,
+    "headlines_scraped": 186,
+    "headlines_processed": 4,
     "stories_published": 0,
     "stories_queued": 0
   },
   "api_costs": {
     "today": {
       "elevenlabs": {
-        "calls": 6,
-        "cost_usd": 0.01755,
+        "calls": 7,
+        "cost_usd": 0.020309999999999998,
         "details": {
-          "characters": 585
+          "characters": 677
         }
       },
       "claude": {
-        "calls": 241,
-        "cost_usd": 0.09430100000000007,
+        "calls": 249,
+        "cost_usd": 0.09636475000000005,
         "details": {
-          "input_tokens": 232979,
-          "output_tokens": 28845
+          "input_tokens": 238309,
+          "output_tokens": 29430
         }
       }
     },
-    "total_usd": 0.1119,
+    "total_usd": 0.1167,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 6.9
+    "budget_pct": 7.2
   },
   "queue": {
     "size": 43,
-    "oldest_item_age_hours": 22.9
+    "oldest_item_age_hours": 23.0
   },
   "stories_today": 4,
   "sources": {
@@ -48,7 +49,7 @@
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +68,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
