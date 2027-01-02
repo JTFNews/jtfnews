@@ -1,13 +1,14 @@
 {
-  "timestamp": "2027-01-02T05:55:49.309627+00:00",
+  "timestamp": "2027-01-02T06:00:47.298322+00:00",
+  "web_refresh_at": "2027-01-02T06:00:47.298322+00:00",
   "uptime_start": "2026-10-23T18:09:07.381810+00:00",
-  "uptime_seconds": 6090402,
+  "uptime_seconds": 6090700,
   "availability_pct": 100.0,
   "cycle": {
-    "number": 3385,
-    "duration_seconds": 0,
-    "headlines_scraped": 0,
-    "headlines_processed": 0,
+    "number": 3386,
+    "duration_seconds": 38.8,
+    "headlines_scraped": 176,
+    "headlines_processed": 2,
     "stories_published": 0,
     "stories_queued": 0
   },
@@ -21,34 +22,42 @@
         }
       },
       "claude": {
-        "calls": 269,
-        "cost_usd": 0.10548850000000005,
+        "calls": 271,
+        "cost_usd": 0.10644175000000006,
         "details": {
-          "input_tokens": 260134,
-          "output_tokens": 32364
+          "input_tokens": 262412,
+          "output_tokens": 32671
         }
       }
     },
-    "total_usd": 0.1258,
+    "total_usd": 0.1268,
     "month_estimate_usd": 5.95,
     "daily_budget": 1.61,
-    "budget_pct": 7.8
+    "budget_pct": 7.9
   },
   "queue": {
     "size": 41,
-    "oldest_item_age_hours": 23.4
+    "oldest_item_age_hours": 23.5
   },
   "stories_today": 4,
   "sources": {
     "total": 21,
-    "successful": 21,
-    "failed": []
+    "successful": 20,
+    "failed": [
+      "France 24"
+    ]
   },
-  "recent_errors": [],
+  "recent_errors": [
+    {
+      "timestamp": "2027-01-02T06:00:12.474807+00:00",
+      "level": "WARNING",
+      "message": "robots.txt blocks: https://www.france24.com/en/"
+    }
+  ],
   "status": {
     "state": "running",
     "stream_health": "online",
-    "next_cycle_minutes": 4,
+    "next_cycle_minutes": 29,
     "degraded_services": []
   },
   "daily_digest": {
@@ -67,5 +76,12 @@
     "archive_audio_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp3",
     "archive_video_url": "https://archive.org/download/jtf-news-2027-01-01/2027-01-01-daily-digest.mp4",
     "podcast_updated": true
+  },
+  "feedback": {
+    "today_submissions": 0,
+    "today_corrections": 0,
+    "total_submissions": 0,
+    "total_corrections": 0,
+    "total_spam_blocked": 0
   }
 }
